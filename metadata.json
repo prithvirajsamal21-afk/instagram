@@ -1,0 +1,6 @@
+{
+  "name": "Xpectra Store",
+  "description": "An elegant, interactive e-commerce catalog and cart experience featuring official merchandise collaborations, detailed product filtering, and a seamless cart checkout flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
